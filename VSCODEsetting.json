@@ -1,0 +1,25 @@
+{
+    "workbench.colorTheme": "lazyvim theme",
+    "files.autoSave": "afterDelay",
+    "editor.fontSize": 18,
+    "workbench.startupEditor": "none",
+
+    "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font Mono",
+    "editor.fontFamily": "JetBrainsMono Nerd Font",
+
+    "terminal.integrated.profiles.linux": {
+    "Host Fish": {
+    "path": "host-spawn",
+    "args": ["fish"]
+      }
+    },
+    "terminal.integrated.defaultProfile.linux": "Host Fish",
+
+    "[c]": {
+      "editor.inlineSuggest.enabled": false,
+
+      "editor.insertSpaces": false,
+      "editor.tabSize": 4,
+      "editor.detectIndentation": false
+    }
+}
